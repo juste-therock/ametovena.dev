@@ -1,3 +1,10 @@
+<?php
+session_start();
+include "lang/en.php";
+
+// Load Language
+$lang_file = isset($_GET['lang']) ? $_GET['lang'] : 'en';
+include "lang/$lang_file.php"; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,13 +18,11 @@
 </head>
 
 <body>
-
 <header class="header">
     <div class="container">
         <div class="logo">
             <a href="index.php">Memphis Software</a>
         </div>
-
         <nav class="navbar">
             <ul class="nav-links">
                 <li><a href="index.php" class="nav-btn">Home</a></li>
@@ -26,12 +31,12 @@
                 <li><a href="pricings.php" class="nav-btn">Pricings</a></li>
                 <li><a href="contact.php" class="nav-btn">Contact</a></li>
             </ul>
-
             <div class="menu-toggle">
                 <span></span>
                 <span></span>
                 <span></span>
             </div>
         </nav>
-    </div>
+        <div><a href="?lang=en">EN</a> | <a href="?lang=fr">FR</a> </div>
+</div>
 </header>

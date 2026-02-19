@@ -25,12 +25,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <br />
 <br />
 <br />
+<h2>Contact Us</h2>
 
 <section class="page">
 <div class="contact-container">
-    <h2>Contact Us</h2>
     <form action="#" method="POST">
-        
         <div class="form-group">
             <label for="name">Full Name</label>
             <input type="text" id="name" name="name" required>
